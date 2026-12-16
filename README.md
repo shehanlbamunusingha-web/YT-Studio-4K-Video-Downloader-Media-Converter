@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="icon.ico" width="96" alt="YT Studio 4K logo">
-
-# YT Studio 4K
+# ⬇️ YT Studio 4K
 
 **A fast, clean Windows desktop app to download and convert video & audio, up to 4K / 8K.**
 
@@ -23,11 +21,6 @@
 **YT Studio 4K** keeps you in control. Paste a link, choose **Video** or **Audio**, pick the format and quality you want, and download. No ads, no browser extensions, no hidden defaults.
 
 It ships as a **single self-contained installer**: Python, FFmpeg and a JavaScript engine are all bundled, so there is nothing else to install.
-
-> 📸 **Screenshots:** add images to a `docs/` folder and link them here.
->
-> `![Download window](docs/download-window.png)`
-> `![Download queue](docs/queue.png)`
 
 ---
 
@@ -165,7 +158,7 @@ Built on the shoulders of [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](h
 
 ## 📄 License
 
-Released under the **MIT License**. Add a `LICENSE` file to your repository, or change this section to the license you prefer.
+Released under the **MIT License**.
 
 <div align="center">
 
